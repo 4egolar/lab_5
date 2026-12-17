@@ -1,0 +1,13 @@
+{
+  "email": "petrovy@mail.ru",
+  "phone": "+79991112233",
+  "ownerName": "Семья Петровых",
+  "type": "FAMILY",
+  "planName": "BUSINESS",
+  "basePrice": 1500.0,
+  "membersCount": 5,
+  "options": [
+    { "name": "Лимонад", "price": 200.0 }
+  ]
+
+}
